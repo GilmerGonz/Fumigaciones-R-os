@@ -4024,6 +4024,33 @@
     .brand-mark span:nth-child(1) { color: #168000; }
     .brand-mark span:nth-child(2) { color: #003bdf; }
     .brand-mark span:nth-child(3) { color: #947500; }
+
+    .brand-logo { gap: 10px; }
+    .brand-mark { flex: 0 0 auto; }
+    .brand-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .footer-brand .brand-logo { align-items: flex-start; max-width: 100%; }
+    .footer-brand .brand-name { display: block; white-space: normal; line-height: 1.3; }
+    .footer-brand .brand-sub { display: block; font-size: 0.875rem; line-height: 1.5; }
+    select.form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      padding-left: 42px;
+      padding-right: 16px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2318212b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 16px center;
+      background-size: 16px;
+    }
+    html.reveal-ready .reveal {
+      transition: opacity 550ms ease, transform 550ms ease;
+    }
+    html.reveal-ready .reveal:not(.is-visible):not(:focus-within) {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html.reveal-ready .reveal { opacity: 1; transform: none; transition: none; }
+    }
   </style>
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
@@ -4947,6 +4974,8 @@
       /* ----------------------------------------------------------------------
          2. Animaciones de entrada suaves al hacer scroll
          ---------------------------------------------------------------------- */
+      document.querySelectorAll('#cobertura .section-header, #cobertura .map-card, .faq-intro, .faq-list, .footer-grid > div, .footer-bottom')
+        .forEach(function (el) { el.classList.add('reveal'); });
       const revealEls = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const revealObserver = new IntersectionObserver(function (entries, observer) {
@@ -4956,15 +4985,15 @@
               observer.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.12 });
-
+        }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
         revealEls.forEach(function (el) {
-          revealObserver.observe(el);
+          if (el.getBoundingClientRect().top < window.innerHeight) {
+            el.classList.add('is-visible');
+          } else {
+            revealObserver.observe(el);
+          }
         });
-      } else {
-        revealEls.forEach(function (el) {
-          el.classList.add('is-visible');
-        });
+        document.documentElement.classList.add('reveal-ready');
       }
 
       /* ----------------------------------------------------------------------
