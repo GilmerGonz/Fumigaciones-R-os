@@ -4007,7 +4007,25 @@
         transition: none;
       }
     }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1px;
+      padding: 4px 7px;
+      border-radius: 8px;
+      background: #fff;
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+    }
+    .brand-mark span:nth-child(1) { color: #168000; }
+    .brand-mark span:nth-child(2) { color: #003bdf; }
+    .brand-mark span:nth-child(3) { color: #947500; }
   </style>
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
   <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
@@ -4018,6 +4036,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="#inicio" class="brand-logo" aria-label="Mantenimiento y Fumigaciones Ríos, C.A. - Inicio">
+        <span class="brand-mark" aria-hidden="true"><span>M</span><span>F</span><span>R</span></span>
         <span class="brand-name">Fumigaciones Ríos</span>
       </a>
 
@@ -4120,7 +4139,7 @@
           <div class="hero-deco-green" aria-hidden="true"></div>
           <div class="hero-image-frame">
             <!-- FOTO REAL: Reemplazar ../../images/hero_technician.jpg con fotografía real de técnico de Mantenimiento y Fumigaciones Ríos, C.A. -->
-            <img src="images/image_1.png" alt="Técnico profesional de fumigación con equipo de protección completo realizando inspección en un espacio limpio" width="800" height="600">
+            <img src="images/image_1.jpg" alt="Técnico profesional de fumigación con equipo de protección completo realizando inspección en un espacio limpio" width="800" height="600">
           </div>
           <div class="hero-floating-badge" aria-label="Atención directa en Punto Fijo y Falcón">
             <span class="hero-floating-badge-dot" aria-hidden="true"></span>
@@ -4217,7 +4236,7 @@
               </svg>
             </div>
             <h3>Desinfección de espacios</h3>
-            <p>Higienización ambiental de superficies y áreas comunes en oficinas, comercios, viviendas e instalaciones de trabajo.</p>
+            <p>Desinfección de espacios contra virus y bacterias en viviendas, comercios e instalaciones industriales.</p>
             <div class="service-card-actions">
               <a href="https://wa.me/584126648793?text=Hola%2C%20quiero%20consultar%20sobre%20el%20servicio%20de%20desinfecci%C3%B3n%20de%20espacios." target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-service-wa="desinfección de espacios">
                 Consultar servicio
@@ -4269,7 +4288,7 @@
     </section>
 
     <!-- Modal de Detalle de Servicio -->
-    <div class="service-modal-backdrop" id="service-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="service-modal-title">
+    <div class="service-modal-backdrop" id="service-modal-backdrop" inert role="dialog" aria-modal="true" aria-labelledby="service-modal-title">
       <div class="service-modal">
         <div class="service-modal-header">
           <div>
@@ -4316,7 +4335,7 @@
         <div class="clients-grid">
           <article class="client-card reveal">
             <!-- FOTO REAL: Reemplazar ../../images/client_hogares.jpg con foto real de ambiente residencial -->
-            <img src="images/image_2.png" alt="Sala y cocina de hogar moderno, limpio e iluminado" loading="lazy" width="640" height="480">
+            <img src="images/image_2.jpg" alt="Sala y cocina de hogar moderno, limpio e iluminado" loading="lazy" width="640" height="480">
             <div class="client-overlay">
               <h3>Hogares</h3>
               <p>Cuidado de casas y apartamentos pensado para el bienestar de familias y mascotas.</p>
@@ -4325,7 +4344,7 @@
 
           <article class="client-card reveal">
             <!-- FOTO REAL: Reemplazar ../../images/client_comercios.jpg con foto real de local comercial -->
-            <img src="images/image_3.png" alt="Interior limpio y ordenado de restaurante y espacio comercial" loading="lazy" width="640" height="480">
+            <img src="images/image_3.jpg" alt="Interior limpio y ordenado de restaurante y espacio comercial" loading="lazy" width="640" height="480">
             <div class="client-overlay">
               <h3>Comercios</h3>
               <p>Atención para restaurantes, tiendas, locales y oficinas con operación continua.</p>
@@ -4334,7 +4353,7 @@
 
           <article class="client-card reveal">
             <!-- FOTO REAL: Reemplazar ../../images/client_industrias.jpg con foto real de almacén o galpón industrial -->
-            <img src="images/image_4.png" alt="Galpón y almacén industrial organizado y limpio" loading="lazy" width="640" height="480">
+            <img src="images/image_4.jpg" alt="Galpón y almacén industrial organizado y limpio" loading="lazy" width="640" height="480">
             <div class="client-overlay">
               <h3>Industrias</h3>
               <p>Control de plagas para galpones, almacenes, depósitos y plantas operativas.</p>
@@ -4359,7 +4378,7 @@
             En Mantenimiento y Fumigaciones Ríos, C.A. brindamos servicios de fumigación residencial, comercial e industrial en Punto Fijo, estado Falcón, con un enfoque claro, cercano y responsable.
           </p>
           <p>
-            Evaluamos la situación de cada cliente para recomendar el servicio adecuado y coordinar la visita de forma directa, sin complicaciones.
+            Escríbenos para consultar el servicio que necesitas y coordinar una cotización.
           </p>
 
           <div class="company-meta-box" aria-label="Datos de registro de la empresa">
@@ -4380,7 +4399,7 @@
             </div>
             <div>
               <h3>Atención a tres tipos de cliente</h3>
-              <p>Cubrimos necesidades en hogares, locales comerciales e instalaciones industriales en la zona.</p>
+              <p>Servicios de fumigación para hogares, comercios e instalaciones industriales.</p>
             </div>
           </div>
 
@@ -4393,7 +4412,7 @@
               </svg>
             </div>
             <div>
-              <h3>Cobertura de distintas plagas</h3>
+              <h3>Servicios de control de plagas</h3>
               <p>Desde insectos rastreros y voladores hasta roedores, gorgojos del grano, desinfección y vehículos.</p>
             </div>
           </div>
@@ -4419,131 +4438,16 @@
     <section id="cobertura">
       <div class="container">
         <div class="section-header">
-          <h2>Cobertura y zonas de servicio</h2>
-          <p>
-            Atendemos en Punto Fijo, la Península de Paraguaná y otras localidades del estado Falcón, coordinando la visita según tu ubicación.
-          </p>
+          <h2>Ubicación y disponibilidad</h2>
+          <p>Estamos en Puerta Maraven, Punto Fijo, estado Falcón. Consulta por WhatsApp la disponibilidad para tu ubicación.</p>
         </div>
-
-        <div class="coverage-grid">
-          <div class="coverage-map-card">
-            <div class="coverage-map-visual" role="region" aria-label="Mapa interactivo de zonas de servicio en Falcón">
-              <svg viewBox="0 0 560 385" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect width="560" height="385" fill="#EBF2FC"></rect>
-                <!-- Mar Caribe / Golfo de Venezuela -->
-                <path d="M0 0H560V385H0V0Z" fill="#E5EFFB"></path>
-                <!-- Silueta estilizada de la Península de Paraguaná y costa de Falcón -->
-                <path d="M126 76C150 48 214 38 262 56C305 72 342 112 342 152C342 184 316 208 294 228C276 244 268 272 284 294C312 326 392 316 462 310C498 307 528 316 544 334V385H186C188 340 212 312 222 286C232 260 220 236 184 222C136 202 98 172 98 134C98 110 108 92 126 76Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"></path>
-                <!-- Vías principales -->
-                <path d="M150 164L214 142L272 116" stroke="#DCE6F5" stroke-width="5" stroke-linecap="round"></path>
-                <path d="M180 182L252 252L338 326L442 332" stroke="#DCE6F5" stroke-width="5" stroke-linecap="round"></path>
-                <!-- Radios de cobertura -->
-                <circle cx="176" cy="176" r="56" fill="#003BFF" fill-opacity="0.06" stroke="#003BFF" stroke-opacity="0.22" stroke-dasharray="4 4"></circle>
-                <circle cx="176" cy="176" r="24" fill="#19B800" fill-opacity="0.10"></circle>
-                <!-- Etiquetas geográficas discretas -->
-                <text x="42" y="54" fill="#5B6675" font-family="Manrope, sans-serif" font-size="11" font-weight="600">Golfo de Venezuela</text>
-                <text x="390" y="96" fill="#5B6675" font-family="Manrope, sans-serif" font-size="11" font-weight="600">Mar Caribe</text>
-                <text x="196" y="102" fill="#5B6675" font-family="Manrope, sans-serif" font-size="11" font-weight="700">Península de Paraguaná</text>
-              </svg>
-
-              <button type="button" class="coverage-pin-btn is-active" data-zone-select="punto-fijo" style="left: 31%; top: 47%;">
-                <span class="coverage-pin-dot" aria-hidden="true"></span>
-                Punto Fijo
-              </button>
-              <button type="button" class="coverage-pin-btn" data-zone-select="judibana" style="left: 26%; top: 32%;">
-                <span class="coverage-pin-dot" aria-hidden="true"></span>
-                Judibana · Los Taques
-              </button>
-              <button type="button" class="coverage-pin-btn" data-zone-select="paraguana" style="left: 49%; top: 31%;">
-                <span class="coverage-pin-dot" aria-hidden="true"></span>
-                Paraguaná
-              </button>
-              <button type="button" class="coverage-pin-btn" data-zone-select="falcon" style="left: 69%; top: 83%;">
-                <span class="coverage-pin-dot" aria-hidden="true"></span>
-                Coro y Costa
-              </button>
+        <div class="map-card">
+          <div class="map-card-footer">
+            <div class="map-card-text">
+              <strong>C.C. Aleymir · Local 03</strong>
+              <span>Calle Dabajuro, planta alta, Puerta Maraven, Punto Fijo 4102, Falcón, Venezuela.</span>
             </div>
-
-            <div class="coverage-map-detail" aria-live="polite">
-              <div class="coverage-detail-header">
-                <h3 id="coverage-active-title">Punto Fijo (Sede principal)</h3>
-                <span class="coverage-badge" id="coverage-active-badge">Atención directa</span>
-              </div>
-              <p class="coverage-detail-desc" id="coverage-active-desc">
-                Cobertura residencial, comercial e industrial desde nuestra sede en Puerta Maraven hacia los principales sectores de la ciudad.
-              </p>
-              <div class="zone-tags" id="coverage-active-tags">
-                <span class="zone-tag">Puerta Maraven</span>
-                <span class="zone-tag">Santa Irene</span>
-                <span class="zone-tag">Las Margaritas</span>
-                <span class="zone-tag">Centro</span>
-                <span class="zone-tag">Banco Obrero</span>
-                <span class="zone-tag">Maraven</span>
-              </div>
-              <div class="coverage-detail-actions">
-                <button type="button" class="btn btn-primary" id="coverage-quote-btn">
-                  Cotizar en esta zona
-                </button>
-                <a href="https://wa.me/584126648793?text=Hola%2C%20quiero%20consultar%20cobertura%20para%20fumigaci%C3%B3n%20en%20Punto%20Fijo." target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="coverage-wa-btn">
-                  Consultar por WhatsApp
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-zones-list" role="list" aria-label="Zonas de cobertura disponibles">
-            <button type="button" class="coverage-zone-card is-active" data-zone-select="punto-fijo">
-              <div class="icon-box icon-box--blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-              </div>
-              <div>
-                <h3>Punto Fijo</h3>
-                <p>Puerta Maraven, Santa Irene, Las Margaritas, Centro, Banco Obrero, Maraven y zonas cercanas.</p>
-              </div>
-            </button>
-
-            <button type="button" class="coverage-zone-card" data-zone-select="judibana">
-              <div class="icon-box icon-box--green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
-                </svg>
-              </div>
-              <div>
-                <h3>Judibana y Los Taques</h3>
-                <p>Judibana, Villa Marina, El Oasis, Amuay, Los Taques y sectores residenciales o comerciales del municipio.</p>
-              </div>
-            </button>
-
-            <button type="button" class="coverage-zone-card" data-zone-select="paraguana">
-              <div class="icon-box icon-box--blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
-                </svg>
-              </div>
-              <div>
-                <h3>Península de Paraguaná</h3>
-                <p>Pueblo Nuevo, Jadacaquiva, Santa Ana, Adícora, El Vínculo y áreas productivas de la península.</p>
-              </div>
-            </button>
-
-            <button type="button" class="coverage-zone-card" data-zone-select="falcon">
-              <div class="icon-box icon-box--green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="1" y="3" width="15" height="13"></rect>
-                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
-                  <circle cx="5.5" cy="18.5" r="2.5"></circle>
-                  <circle cx="18.5" cy="18.5" r="2.5"></circle>
-                </svg>
-              </div>
-              <div>
-                <h3>Coro y otras zonas de Falcón</h3>
-                <p>Coro, La Vela, Tucacas, Chichiriviche y traslados a otros estados bajo coordinación previa.</p>
-              </div>
-            </button>
+            <a class="btn btn-primary" href="https://wa.me/584126648793?text=Hola%2C%20quiero%20consultar%20la%20disponibilidad%20del%20servicio%20en%20mi%20zona." target="_blank" rel="noopener noreferrer">Consultar disponibilidad</a>
           </div>
         </div>
       </div>
@@ -4612,7 +4516,7 @@
             <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
               <div class="faq-panel-inner">
                 <p>
-                  Nuestra sede está en Puerta Maraven, Punto Fijo, y cubrimos sectores de la Península de Paraguaná como Judibana y Los Taques, además de coordinar servicios en Coro y otras localidades del estado Falcón.
+                  Nuestra sede está en Puerta Maraven, Punto Fijo. Escríbenos con tu ubicación para consultar la disponibilidad en otras zonas.
                 </p>
               </div>
             </div>
@@ -4652,7 +4556,7 @@
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-trigger-6">
-              <span>¿Trabajan con empresas y emiten datos fiscales?</span>
+              <span>¿Atienden comercios e industrias?</span>
               <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="6 9 12 15 18 9"></polyline>
               </svg>
@@ -4660,7 +4564,7 @@
             <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-trigger-6">
               <div class="faq-panel-inner">
                 <p>
-                  Sí, atendemos a clientes residenciales, comercios e industrias bajo nuestra razón social Mantenimiento y Fumigaciones Ríos, C.A. (RIF J-29965311-0).
+                  Sí, ofrecemos fumigación residencial, comercial e industrial. Nuestra razón social es Mantenimiento y Fumigaciones Ríos, C.A. (RIF J-29965311-0).
                 </p>
               </div>
             </div>
@@ -4778,31 +4682,14 @@
                 <div class="form-row-2">
                   <div class="form-field">
                     <label for="campo-estado" class="form-label">Estado</label>
-                    <select id="campo-estado" name="estado" class="form-control" required>
-                      <option value="Falcón" selected>Falcón</option>
-                      <option value="Zulia">Zulia</option>
-                      <option value="Carabobo">Carabobo</option>
-                      <option value="Lara">Lara</option>
-                      <option value="Aragua">Aragua</option>
-                      <option value="Distrito Capital">Distrito Capital</option>
-                      <option value="Miranda">Miranda</option>
-                      <option value="Otro estado">Otro estado</option>
-                    </select>
-                    <span class="field-error" id="error-estado" role="alert">Por favor, selecciona un estado.</span>
+                    <input type="text" id="campo-estado" name="estado" class="form-control" value="Falcón" required autocomplete="address-level1">
+                    <span class="field-error" id="error-estado" role="alert">Por favor, indica el estado.</span>
                   </div>
 
                   <div class="form-field">
                     <label for="campo-ciudad" class="form-label">Ciudad</label>
-                    <select id="campo-ciudad" name="ciudad" class="form-control" required>
-                      <option value="Punto Fijo" selected>Punto Fijo</option>
-                      <option value="Coro">Coro</option>
-                      <option value="Judibana">Judibana</option>
-                      <option value="Los Taques">Los Taques</option>
-                      <option value="Tucacas">Tucacas</option>
-                      <option value="Chichiriviche">Chichiriviche</option>
-                      <option value="Otra ciudad">Otra ciudad</option>
-                    </select>
-                    <span class="field-error" id="error-ciudad" role="alert">Por favor, selecciona una ciudad.</span>
+                    <input type="text" id="campo-ciudad" name="ciudad" class="form-control" placeholder="Ej.: Punto Fijo" required autocomplete="address-level2">
+                    <span class="field-error" id="error-ciudad" role="alert">Por favor, indica la ciudad.</span>
                   </div>
                 </div>
 
@@ -4843,7 +4730,7 @@
         <div class="footer-brand">
           <!-- PLACEHOLDER: Reemplazar con versión clara del logotipo oficial sobre fondo oscuro -->
           <a href="#inicio" class="brand-logo" aria-label="Mantenimiento y Fumigaciones Ríos, C.A.">
-            <span class="brand-mark" aria-hidden="true">MR</span>
+            <span class="brand-mark" aria-hidden="true"><span>M</span><span>F</span><span>R</span></span>
             <span class="brand-text">
               <span class="brand-name">Fumigaciones Ríos</span>
               <span class="brand-sub">Mantenimiento y Fumigaciones Ríos, C.A.</span>
@@ -4923,13 +4810,13 @@
     </svg>
   </button>
 
-  <aside class="assistant-panel" id="assistant-panel" role="dialog" aria-modal="false" aria-labelledby="assistant-title">
+  <aside class="assistant-panel" id="assistant-panel" inert role="dialog" aria-modal="false" aria-labelledby="assistant-title">
     <div class="assistant-header">
       <div class="assistant-profile">
         <div class="assistant-avatar" aria-hidden="true">AR</div>
         <div>
           <div class="assistant-title" id="assistant-title">Asistente Ríos</div>
-          <div class="assistant-status">En línea · Orientación rápida</div>
+          <div class="assistant-status">Guía de servicios</div>
         </div>
       </div>
       <button type="button" class="assistant-close" id="assistant-close" aria-label="Cerrar asistente">
@@ -4980,7 +4867,7 @@
           },
           industrial: {
             label: 'Fumigación industrial',
-            reply: 'Cubrimos galpones, almacenes y plantas operativas, incluyendo control de roedores y gorgojos del grano. Contáctanos por WhatsApp para evaluar tu espacio.',
+            reply: 'Consulta por fumigación industrial y describe tu instalación por WhatsApp para solicitar una cotización.',
             waMessage: 'Hola, necesito información sobre fumigación industrial en Punto Fijo.'
           }
         }
@@ -5083,35 +4970,8 @@
       /* ----------------------------------------------------------------------
          3. Validación de formulario y envío a WhatsApp
          ---------------------------------------------------------------------- */
-      const CITIES_BY_STATE = {
-        'Falcón': ['Punto Fijo', 'Coro', 'Judibana', 'Los Taques', 'Tucacas', 'Chichiriviche', 'Otra ciudad'],
-        'Zulia': ['Maracaibo', 'Cabimas', 'Ciudad Ojeda', 'Otra ciudad'],
-        'Carabobo': ['Valencia', 'Puerto Cabello', 'Guacara', 'Otra ciudad'],
-        'Lara': ['Barquisimeto', 'Cabudare', 'Carora', 'Otra ciudad'],
-        'Aragua': ['Maracay', 'Turmero', 'La Victoria', 'Otra ciudad'],
-        'Distrito Capital': ['Caracas'],
-        'Miranda': ['Los Teques', 'Guarenas', 'Guatire', 'Baruta', 'Otra ciudad'],
-        'Otro estado': ['Otra ciudad']
-      };
-
       const estadoSelect = document.getElementById('campo-estado');
       const ciudadSelect = document.getElementById('campo-ciudad');
-
-      if (estadoSelect && ciudadSelect) {
-        estadoSelect.addEventListener('change', function () {
-          const cities = CITIES_BY_STATE[estadoSelect.value] || ['Otra ciudad'];
-          ciudadSelect.innerHTML = '';
-          cities.forEach(function (city) {
-            const option = document.createElement('option');
-            option.value = city;
-            option.textContent = city;
-            ciudadSelect.appendChild(option);
-          });
-          ciudadSelect.classList.remove('is-invalid');
-          const errCiudad = document.getElementById('error-ciudad');
-          if (errCiudad) errCiudad.classList.remove('is-visible');
-        });
-      }
 
       const quoteForm = document.getElementById('quote-form');
       const formStatus = document.getElementById('form-status');
@@ -5184,6 +5044,7 @@
       const optionsContainer = document.getElementById('assistant-options');
 
       function openAssistant() {
+        panel.inert = false;
         panel.classList.add('is-open');
         launcher.setAttribute('aria-expanded', 'true');
         closeBtn.focus();
@@ -5191,6 +5052,7 @@
 
       function closeAssistant() {
         panel.classList.remove('is-open');
+        panel.inert = true;
         launcher.setAttribute('aria-expanded', 'false');
         launcher.focus();
       }
@@ -5307,7 +5169,7 @@
         },
         desinfeccion: {
           title: 'Desinfección de espacios',
-          subtitle: 'Higienización ambiental de superficies y áreas de uso común.',
+          subtitle: 'Consulta por la desinfección de espacios contra virus y bacterias.',
           tags: ['Hogares', 'Oficinas', 'Comercios'],
           points: [
             'Atención en ambientes residenciales, oficinas, tiendas y áreas operativas.',
@@ -5379,12 +5241,14 @@
         });
 
         modalWa.href = buildWhatsAppUrl(detail.waMessage);
+        modalBackdrop.inert = false;
         modalBackdrop.classList.add('is-open');
         modalClose.focus();
       }
 
       function closeServiceModal() {
         modalBackdrop.classList.remove('is-open');
+        modalBackdrop.inert = true;
         if (lastTriggerBtn) {
           lastTriggerBtn.focus();
         }
@@ -5424,114 +5288,6 @@
       });
 
       /* ----------------------------------------------------------------------
-         5B. Mapa de cobertura y zonas de servicio
-         ---------------------------------------------------------------------- */
-      const COVERAGE_ZONES = {
-        'punto-fijo': {
-          title: 'Punto Fijo (Sede principal)',
-          badge: 'Atención directa',
-          desc: 'Cobertura residencial, comercial e industrial desde nuestra sede en Puerta Maraven hacia los principales sectores de la ciudad.',
-          tags: ['Puerta Maraven', 'Santa Irene', 'Las Margaritas', 'Centro', 'Banco Obrero', 'Maraven'],
-          estado: 'Falcón',
-          ciudad: 'Punto Fijo',
-          zonaDefault: 'Puerta Maraven',
-          waMessage: 'Hola, quiero consultar cobertura para fumigación en Punto Fijo.'
-        },
-        judibana: {
-          title: 'Judibana y Los Taques',
-          badge: 'Cobertura frecuente',
-          desc: 'Atención directa para viviendas, comercios y áreas operativas en el municipio Los Taques y alrededores.',
-          tags: ['Judibana', 'Villa Marina', 'El Oasis', 'Amuay', 'Los Taques'],
-          estado: 'Falcón',
-          ciudad: 'Judibana',
-          zonaDefault: 'Judibana / Los Taques',
-          waMessage: 'Hola, quiero consultar cobertura para fumigación en Judibana y Los Taques.'
-        },
-        paraguana: {
-          title: 'Península de Paraguaná',
-          badge: 'Cobertura regional',
-          desc: 'Coordinamos visitas para hogares, fincas, posadas y comercios en las distintas poblaciones de la península.',
-          tags: ['Pueblo Nuevo', 'Jadacaquiva', 'Santa Ana', 'Adícora', 'El Vínculo'],
-          estado: 'Falcón',
-          ciudad: 'Otra ciudad',
-          zonaDefault: 'Península de Paraguaná',
-          waMessage: 'Hola, quiero consultar cobertura para fumigación en la Península de Paraguaná.'
-        },
-        falcon: {
-          title: 'Coro y otras zonas de Falcón',
-          badge: 'Bajo coordinación',
-          desc: 'Atendemos servicios comerciales, industriales y residenciales en Coro, la costa oriental y otros estados previa coordinación.',
-          tags: ['Coro', 'La Vela', 'Tucacas', 'Chichiriviche', 'Otros estados'],
-          estado: 'Falcón',
-          ciudad: 'Coro',
-          zonaDefault: 'Coro',
-          waMessage: 'Hola, quiero consultar disponibilidad de servicio en Coro u otra zona de Falcón.'
-        }
-      };
-
-      let activeCoverageKey = 'punto-fijo';
-      const covTitle = document.getElementById('coverage-active-title');
-      const covBadge = document.getElementById('coverage-active-badge');
-      const covDesc = document.getElementById('coverage-active-desc');
-      const covTags = document.getElementById('coverage-active-tags');
-      const covWaBtn = document.getElementById('coverage-wa-btn');
-      const covQuoteBtn = document.getElementById('coverage-quote-btn');
-
-      function selectCoverageZone(key) {
-        const data = COVERAGE_ZONES[key];
-        if (!data) return;
-        activeCoverageKey = key;
-
-        document.querySelectorAll('[data-zone-select]').forEach(function (el) {
-          el.classList.toggle('is-active', el.getAttribute('data-zone-select') === key);
-        });
-
-        if (covTitle) covTitle.textContent = data.title;
-        if (covBadge) covBadge.textContent = data.badge;
-        if (covDesc) covDesc.textContent = data.desc;
-        if (covWaBtn) covWaBtn.href = buildWhatsAppUrl(data.waMessage);
-
-        if (covTags) {
-          covTags.innerHTML = '';
-          data.tags.forEach(function (tagText) {
-            const span = document.createElement('span');
-            span.className = 'zone-tag';
-            span.textContent = tagText;
-            covTags.appendChild(span);
-          });
-        }
-      }
-
-      document.querySelectorAll('[data-zone-select]').forEach(function (el) {
-        el.addEventListener('click', function () {
-          selectCoverageZone(el.getAttribute('data-zone-select'));
-        });
-      });
-
-      if (covQuoteBtn) {
-        covQuoteBtn.addEventListener('click', function () {
-          const data = COVERAGE_ZONES[activeCoverageKey];
-          const estadoSelect = document.getElementById('campo-estado');
-          const ciudadSelect = document.getElementById('campo-ciudad');
-          const zonaInput = document.getElementById('campo-zona');
-
-          if (data && estadoSelect && ciudadSelect) {
-            estadoSelect.value = data.estado;
-            estadoSelect.dispatchEvent(new Event('change'));
-            ciudadSelect.value = data.ciudad;
-            if (zonaInput && !zonaInput.value.trim()) {
-              zonaInput.value = data.zonaDefault;
-            }
-          }
-
-          const contacto = document.getElementById('contacto');
-          if (contacto) {
-            contacto.scrollIntoView({ behavior: 'smooth' });
-          }
-        });
-      }
-
-      /* ----------------------------------------------------------------------
          5C. Acordeón de Preguntas Frecuentes (FAQ)
          ---------------------------------------------------------------------- */
       const faqItems = document.querySelectorAll('#faq-accordion .faq-item');
@@ -5559,12 +5315,15 @@
       const backToTopBtn = document.getElementById('back-to-top-btn');
 
       if (copyRifBtn) {
-        copyRifBtn.addEventListener('click', function () {
+        copyRifBtn.addEventListener('click', async function () {
           const rifText = 'J-29965311-0';
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(rifText).catch(function () {});
+          try {
+            if (!navigator.clipboard) throw new Error('Clipboard unavailable');
+            await navigator.clipboard.writeText(rifText);
+            copyRifBtn.textContent = 'RIF copiado';
+          } catch {
+            copyRifBtn.textContent = rifText;
           }
-          copyRifBtn.textContent = 'RIF copiado';
           window.setTimeout(function () {
             copyRifBtn.textContent = 'Copiar RIF';
           }, 2000);
